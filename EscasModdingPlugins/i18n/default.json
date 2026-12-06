@@ -18,7 +18,7 @@
 
 	/* Console command - EMP ListMailFlags */
 
-	"Commands.EMP.ListMailFlags.UnrecognizedMailType": "The mail type \"{{MAILTYPE}}\" is not receognized. For more information, type \"EMP help ListMailFlags\".",
+	"Commands.EMP.ListMailFlags.UnrecognizedMailType": "The mail type \"{{MAILTYPE}}\" is not recognized. For more information, type \"EMP help ListMailFlags\".",
 	"Commands.EMP.ListMailFlags.Mailbox": "Mail flags in \"Mailbox\":",
 	"Commands.EMP.ListMailFlags.Received": "Mail flags in \"Received\":",
 	"Commands.EMP.ListMailFlags.Tomorrow": "Mail flags in \"Tomorrow\":",
